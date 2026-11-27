@@ -33,8 +33,7 @@ async function convertCurrency() {
     }
     catch (error) {
 
-        a.innerHTML =
-            "Something went wrong. Please try again.";
+        a.innerHTML ="Something went wrong. Please try again.";
 
         console.log(error);
     }
