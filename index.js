@@ -27,7 +27,7 @@ async function convertCurrency() {
         let convertedAmount = amount * rate;
 
         let a=document.getElementById("result")
-           a.innerHTML= amount + " " + fromCurrency + " = " +
+        a.innerHTML= amount + " " + fromCurrency + " = " +
             convertedAmount.toFixed(2) + " " + toCurrency;
 
     }
